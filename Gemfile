@@ -25,3 +25,6 @@ gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 if RUBY_PLATFORM =~ /linux-musl/
   gem "jekyll-sass-converter", "~> 2.0"
 end
+
+# Ruby 3.4 no longer bundles bigdecimal as a default gem, but liquid 4 requires it
+gem "bigdecimal"
