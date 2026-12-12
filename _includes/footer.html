@@ -29,6 +29,13 @@
           </span>
         {% endif %}
       </p>
+
+      {% if page.url == '/' and site.homepage_commit %}
+        <p>
+          Last updated:
+          <a href="{{ site.homepage_commit.url }}" target="_blank" rel="noopener">{{ site.homepage_commit.month }}</a>
+        </p>
+      {% endif %}
     </div>
   </div>
 </footer>
