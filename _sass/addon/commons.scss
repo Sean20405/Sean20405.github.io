@@ -1379,7 +1379,7 @@ $btn-mb: 0.5rem;
   footer {
     p {
       width: auto;
-      &:last-child {
+      &:not(:first-child) {
         &::before {
           content: '-';
           margin: 0 0.75rem;
